@@ -1,1 +1,1 @@
-2027-01-02T08:20:19.258Z scanned=27 rows=5 err= events=277(+0) {"nofill":115,"closed":150,"open":12} pageerrors=0
+2027-01-02T15:40:21.007Z scanned=32 rows=5 err= events=278(+1) {"nofill":115,"closed":151,"open":11,"waiting":1} pageerrors=0
